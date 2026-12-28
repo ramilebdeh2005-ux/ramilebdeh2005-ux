@@ -59,14 +59,12 @@ I design and build complete AI systems: the agents and models, the retrieval, an
 
 ```mermaid
 flowchart LR
-  A[Arabic or English file] --> B[Rebuild text and lines]
-  B --> C[(Passages with exact positions)]
-  Q[Question] --> D[Search by characters and meaning]
-  C --> D --> E{Enough evidence?}
-  E -- yes --> F[Copy the best sentence]
-  F --> G{Same as the stored page?}
-  G -- yes --> H[Answer, quote and page]
-  E -- no --> I[Not found in your files]
+  A[Your files] --> B[(Rebuilt text, exact positions)]
+  Q[Question] --> C[Search by characters and meaning]
+  B --> C --> D{Enough evidence?}
+  D -- yes --> E[Copy the sentence, check it against the page]
+  E --> F[Answer, quote, page]
+  D -- no --> G[Not found]
 ```
 
 **Two problems worth the effort.** PDF libraries return Arabic in the wrong order, so the extractor rebuilds every line from character positions. And generated text can invent facts, so an answer here is a copied sentence, compared with the stored page before it is shown.
@@ -125,17 +123,13 @@ flowchart LR
 <br>
 
 ```mermaid
-flowchart TD
-  A[Decision request] --> B[CDO: recall precedent]
-  B --> C[CEO: split the question]
-  C --> D[CFO, CMO, CRO, CLO, CHRO, CTO in parallel]
-  D --> E{Positions conflict?}
-  E -- yes --> F[Negotiation] --> G[QA: verify claims]
-  E -- no --> G
-  G --> H{Legal veto or board threshold?}
-  H -- no --> I[Decision dossier]
-  H -- yes --> J[Human approval] --> I
-  I --> K[(Replayable trace)]
+flowchart LR
+  A[Decision request] --> B[CDO finds precedent]
+  B --> C[Executive units analyse in parallel and negotiate]
+  C --> D[QA verifies the claims]
+  D --> E{Veto or threshold?}
+  E -- no --> F[Decision dossier with a replayable trace]
+  E -- yes --> G[Human approval] --> F
 ```
 
 | Layer | Implementation |
@@ -165,17 +159,16 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  A[Question or metric alert] --> B[Plan]
-  B --> C[Parallel sub-agents]
-  C --> D[Read-only SQL]
-  C --> E[Python statistics]
-  C --> F[Document retrieval]
-  D --> G[Test each cause]
-  E --> G
-  F --> G
-  G --> H{Figure found in a result?}
-  H -- yes --> I[Answer with its queries]
-  H -- no --> J[Flagged as unverified]
+  A[Question or alert] --> B[Plan]
+  B --> C[Read-only SQL]
+  B --> D[Python statistics]
+  B --> E[Document retrieval]
+  C --> F[Test each cause]
+  D --> F
+  E --> F
+  F --> G{Figure found in a result?}
+  G -- yes --> H[Answer with its queries]
+  G -- no --> I[Flagged as unverified]
 ```
 
 | Layer | What it does |
@@ -204,15 +197,13 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  A[WhatsApp message] --> B[Signed webhook]
-  B --> C[LangGraph agent picks a tool]
-  C --> D[Booking]
-  C --> E[Clinic documents]
-  C --> F[Staff handoff]
-  D --> G{Slot free in the live calendar?}
-  G -- yes --> H[Preview and confirm] --> I[(Appointment)]
-  G -- no --> J[Offer another slot]
-  I --> K[Reminders and waitlist]
+  A[WhatsApp message] --> B[Agent picks a tool]
+  B --> C[Clinic documents]
+  B --> D[Booking]
+  B --> E[Staff handoff]
+  D --> F{Free in the live calendar?}
+  F -- yes --> G[Confirm, then remind]
+  F -- no --> H[Offer another slot]
 ```
 
 | Layer | What it does |
