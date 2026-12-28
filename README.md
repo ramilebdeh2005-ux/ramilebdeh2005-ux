@@ -368,10 +368,7 @@ flowchart LR
 **AI Intern, Shamsieh Technology Services**<br>
 Amman, Jordan. July to August 2026, 240 hours.
 
-1. Contributed to **Luma Architect (LUMA)**, an internal platform where 11 AI agents, each named after a computing pioneer, turn plain-language software ideas into engineering blueprints exportable to PDF and Markdown.
-   - The council: Turing plans and arbitrates; Grove (business analysis) and Lovelace (requirements) feed Brooks, Codd, Fielding, and Norman (architecture, database, API, and UI/UX) in parallel, followed by Diffie (security), Hopper (QA), Torvalds (DevOps), and Knuth (assembly).
-   - Worked with the orchestration engine: queue-based worker, Turing-arbitrated cross-agent debate, per-agent validators with corrective re-prompts, a three-layer context manager, OpenAI/Gemini failover, and live streaming to a council-room UI.
-
+1. Contributed to **Luma Architect (LUMA)**, an internal platform where 11 AI agents turn plain-language software ideas into engineering blueprints.
 2. Built a grounded RAG assistant with source citations and explicit "not found" handling: [AI-Agent](https://github.com/ramilebdeh2005-ux/AI-Agent).
 
 **B.Sc. in Data Science and Artificial Intelligence, Amman Arab University**<br>
