@@ -21,7 +21,8 @@ from fontTools.varLib.instancer import instantiateVariableFont
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets"
 INK, SOFT, DIM = "#fbf4f1", "#cfc6c8", "#9d9398"
-EMBER, FLAME = "#ff5a2a", "#ffb08f"
+GOLD, PALE = "#c8a26a", "#ecd9b4"  # the banners; each project keeps its own colour
+METAL = "url(#au)"
 
 GLYPHS: dict[str, str] = {}  # the picture being drawn
 
@@ -105,9 +106,10 @@ def at(delay, total, inner, cls="s"):
     return f'<g class="{cls}" style="--t:{total}s;--d:{delay}s">{inner}</g>'
 
 
-def save(name, w, h, art, label, accent=EMBER, extra=""):
+def save(name, w, h, art, label, accent=GOLD, extra=""):
     glyphs = "".join(f'<path id="{k}" d="{v}"/>' for k, v in GLYPHS.items() if v)
-    head = f'<marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="{accent}"/></marker>'
+    head = f'<linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6e7c8"/><stop offset=".38" stop-color="#cfa873"/><stop offset=".62" stop-color="#a67c48"/><stop offset="1" stop-color="#e6cc9c"/></linearGradient>' if METAL in art else ""
+    head += f'<marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="{accent}"/></marker>'
     (OUT / f"{name}.svg").write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{label}"><style>{CSS}</style><defs>{head}{extra}{glyphs}</defs>{art}</svg>\n',
         "utf-8", newline="\n",
@@ -272,7 +274,7 @@ def v_bellabeat(c, hi):
 
 
 CARDS = {
-    "linguaforge": dict(c=EMBER, hi=FLAME, bg="#190a06", kind="Arabic AI platform", state="v1.0, private code", name="LINGUAFORGE X",
+    "linguaforge": dict(c="#ff5a2a", hi="#ffb08f", bg="#190a06", kind="Arabic AI platform", state="v1.0, private code", name="LINGUAFORGE X",
         sub="Arabic AI, from dataset to cited answer", text="A complete local platform: it trains Arabic models, compares and governs them, and answers questions about documents with a verified quote.",
         nums=[("331", "automated tests"), ("50", "model versions"), ("5", "Arabic NLP tools")],
         flow=["Version data", "Train models", "Compare, govern", "Read documents", "Quote evidence"],
@@ -398,36 +400,36 @@ def orbit(cx, cy, R, size):
     """The project map: every system feeds one idea."""
     s = ""
     for r, t, o in ((R * 0.47, 40, 0.9), (R, 90, 0.5), (R * 1.28, 140, 0.25)):
-        s += f'<circle class="x" cx="{cx}" cy="{cy}" r="{r:.0f}" fill="none" stroke="{EMBER}" stroke-width="1.6" stroke-opacity="{o}" stroke-dasharray="3 11"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="{-360 if r == R else 360} {cx} {cy}" dur="{t}s" repeatCount="indefinite"/></circle>'
+        s += f'<circle class="x" cx="{cx}" cy="{cy}" r="{r:.0f}" fill="none" stroke="{GOLD}" stroke-width="1.6" stroke-opacity="{o}" stroke-dasharray="3 11"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="{-360 if r == R else 360} {cx} {cy}" dur="{t}s" repeatCount="indefinite"/></circle>'
     names = ["linguaforge", "darb", "enterpriseflow", "assistant", "bellabeat", "talentflow", "shifaa", "apex"]
     for i, k in enumerate(names):
         d, a = CARDS[k], math.radians(-90 + i * 45)
         x, y, side = cx + R * math.cos(a), cy + R * math.sin(a), math.cos(a)
         p = f"M{x:.0f} {y:.0f}L{cx} {cy}"
         s += f'<path d="{p}" stroke="{d["c"]}" stroke-width="1.6" stroke-opacity=".5"/>' + pulse(p, d["c"], 3.2, i * 0.4, 5)
-        s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="17" fill="#160805" stroke="{d["c"]}" stroke-width="3"/><circle class="b" style="animation-delay:-{i * .4:.1f}s" cx="{x:.0f}" cy="{y:.0f}" r="8" fill="{d["c"]}"/>'
+        s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="17" fill="#0a0908" stroke="{d["c"]}" stroke-width="3"/><circle class="b" style="animation-delay:-{i * .4:.1f}s" cx="{x:.0f}" cy="{y:.0f}" r="8" fill="{d["c"]}"/>'
         label = {"assistant": "Assistant"}.get(k, d["name"].replace(" AI", ""))
         if 0.1 < abs(side) < 0.9:
             s += bold(label, x + (28 if side > 0 else -28), y + 7, size, INK, "start" if side > 0 else "end")
         else:
             s += bold(label, x, y + (-30 if i == 0 else 28 + size), size, INK, "middle")
     core = R * 0.35
-    s += f'<circle cx="{cx}" cy="{cy}" r="{core:.0f}" fill="{EMBER}"/><circle class="m" cx="{cx}" cy="{cy}" r="{core:.0f}" fill="none" stroke="{EMBER}" stroke-width="3"><animate attributeName="r" values="{core:.0f};{core * 1.7:.0f}" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="3s" repeatCount="indefinite"/></circle>'
-    return s + bold("Evidence", cx, cy + 1, 23, "#160805", "middle") + body("first", cx, cy + 25, 20, "#160805", "middle")
+    s += f'<circle cx="{cx}" cy="{cy}" r="{core:.0f}" fill="{METAL}"/><circle class="m" cx="{cx}" cy="{cy}" r="{core:.0f}" fill="none" stroke="{GOLD}" stroke-width="3"><animate attributeName="r" values="{core:.0f};{core * 1.7:.0f}" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="3s" repeatCount="indefinite"/></circle>'
+    return s + bold("Evidence", cx, cy + 1, 23, "#0a0908", "middle") + body("first", cx, cy + 25, 20, "#0a0908", "middle")
 
 
 def intro(x, y, width, name, sub, size):
-    s = tag(x, y, "AI engineering portfolio", FLAME, "#260e08", dot=True)
+    s = tag(x, y, "AI engineering portfolio", PALE, "#15120e", dot=True)
     y += 60 + name
     s += black("Rami", x - 3, y, name, INK, track=-2) + black("Abu Lebdeh", x - 3, y + name * 0.98, name, INK, track=-2)
     y += name * 0.98 + sub * 2
-    s += bold("Data Science and Artificial Intelligence", x, y, sub, FLAME)
+    s += bold("Data Science and Artificial Intelligence", x, y, sub, PALE)
     y += sub * 2.4
     s += body("I build", x, y, size - 4, SOFT)
     for i, t in enumerate(("Agentic AI and multi-agent systems", "Arabic NLP and language models", "Retrieval with verified answers", "Data and decision intelligence")):
         s += f'<g class="{"p0" if i == 0 else "p"}" style="animation-delay:{i * 3}s">{bold(t, x, y + size * 1.35, size, INK)}</g>'
     y += size * 1.35 + 24
-    return s + rect(x, y, width, 3, "#4a1d10", 1) + f'<rect class="m" x="{x}" y="{y:.0f}" width="{width}" height="3" fill="{EMBER}"><animate attributeName="width" values="0;{width}" dur="3s" repeatCount="indefinite"/></rect>'
+    return s + rect(x, y, width, 3, "#3a3022", 1) + f'<rect class="m" x="{x}" y="{y:.0f}" width="{width}" height="3" fill="{GOLD}"><animate attributeName="width" values="0;{width}" dur="3s" repeatCount="indefinite"/></rect>'
 
 
 def hero():
@@ -435,61 +437,61 @@ def hero():
     keep = CSS
     CSS += ".p,.p0{animation:p 12s linear infinite}.p{opacity:0}@keyframes p{0%{opacity:0}2%,23%{opacity:1}25%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){.p,.p0{animation:none}}"
     label = "Rami Abu Lebdeh. Data Science and Artificial Intelligence, Amman, Jordan. I build agentic AI and multi-agent systems, Arabic NLP and language models, retrieval with verified answers, and data and decision intelligence. A map shows eight projects around one idea: evidence first."
-    glow = lambda e, x, y: e.replace('cx="88%" cy="0%" r="80%"', f'cx="{x}%" cy="{y}%" r="58%"').replace(".26", ".42")
+    glow = lambda e, x, y: e.replace('cx="88%" cy="0%" r="80%"', f'cx="{x}%" cy="{y}%" r="58%"').replace(".26", ".3")
     W, H = 1200, 600
-    extra, s = ground(W, H, EMBER, "#160805", 26)
+    extra, s = ground(W, H, GOLD, "#0a0908", 26)
     s += orbit(900, 300, 190, 20) + intro(52, 54, 470, 84, 25, 27)
     s += body("Amman, Jordan", 52, 552, 20, DIM) + body("B.Sc. expected 2027", 522, 552, 20, DIM, "end")
-    save("hero", W, H, f'<g clip-path="url(#k)">{s}</g>', label, EMBER, glow(extra, 76, 50))
+    save("hero", W, H, f'<g clip-path="url(#k)">{s}</g>', label, GOLD, glow(extra, 76, 50))
     W, H = 640, 1060
-    extra, s = ground(W, H, EMBER, "#160805", 26)
+    extra, s = ground(W, H, GOLD, "#0a0908", 26)
     s += intro(40, 44, 560, 84, 28, 32) + orbit(320, 760, 190, 23)
-    save("hero-m", W, H, f'<g clip-path="url(#k)">{s}</g>', label, EMBER, glow(extra, 50, 72))
+    save("hero-m", W, H, f'<g clip-path="url(#k)">{s}</g>', label, GOLD, glow(extra, 50, 72))
     CSS = keep
 
 
 def section(key, title, sub, strength=0):
     W, H = 1200, 108
-    extra, s = ground(W, H, EMBER, "#190a06", 18)
+    extra, s = ground(W, H, GOLD, "#0a0908", 18)
     s += black(title, 40, 55, 38, INK, track=-0.5) + body(sub, 40, 86, 21, SOFT)
     if strength:
         for i in range(3):
-            s += rect(1080 + i * 28, 70 - i * 18, 18, 14 + i * 18, EMBER if i < strength else "#4a1d10", 4, attrs=f'class="b" style="animation-delay:{i * .3}s"' if i < strength else "")
+            s += rect(1080 + i * 28, 70 - i * 18, 18, 14 + i * 18, METAL if i < strength else "#3a3022", 4, attrs=f'class="b" style="animation-delay:{i * .3}s"' if i < strength else "")
     else:
-        s += wire("M880 54H1150", EMBER, 2.4) + pulse("M880 54H1150", FLAME, 3)
-    save(f"s-{key}", W, H, f'<g clip-path="url(#k)">{s}</g>', f"{title}. {sub}", EMBER, extra)
+        s += wire("M880 54H1150", GOLD, 2.4) + pulse("M880 54H1150", PALE, 3)
+    save(f"s-{key}", W, H, f'<g clip-path="url(#k)">{s}</g>', f"{title}. {sub}", GOLD, extra)
     rows = body.lines(sub, 560, 25)
     W, H = 640, 106 + 34 * len(rows)
-    extra, s = ground(W, H, EMBER, "#190a06", 18)
+    extra, s = ground(W, H, GOLD, "#0a0908", 18)
     s += black(title, 36, 64, min(42, 568 / black.width(title, 1)), INK) + "".join(body(t, 36, 106 + i * 34, 25, SOFT) for i, t in enumerate(rows))
-    save(f"s-{key}-m", W, H, f'<g clip-path="url(#k)">{s}</g>', f"{title}. {sub}", EMBER, extra)
+    save(f"s-{key}-m", W, H, f'<g clip-path="url(#k)">{s}</g>', f"{title}. {sub}", GOLD, extra)
 
 
-def button(key, label, W=280, c=EMBER):
+def button(key, label, W=280, c=GOLD):
     H = 72
-    s = rect(2, 2, W - 4, H - 4, "#190a06", 16, stroke=c, sw=2.5) + rect(22, 25, 7, 22, c, 3, attrs='class="b"') + bold(label, 46, 45, 25, INK)
+    s = rect(2, 2, W - 4, H - 4, "#0a0908", 16, stroke=METAL, sw=2.5) + rect(22, 25, 7, 22, c, 3, attrs='class="b"') + bold(label, 46, 45, 25, INK)
     save(f"b-{key}", W, H, s, label)
 
 
 def journey():
     W, H = 1200, 250
-    extra, s = ground(W, H, EMBER, "#140a0a")
+    extra, s = ground(W, H, GOLD, "#0a0908")
     stops = [("bellabeat", "Analyse"), ("darb", "Investigate"), ("apex", "Decide"), ("shifaa", "Act"), ("enterpriseflow", "Operate"), ("talentflow", "People"), ("linguaforge", "Language")]
     line = "M96 122H1104"
-    s += bold("From data, to decisions, to language", 600, 52, 25, FLAME, "middle") + wire(line, SOFT, 2.4, head=False) + pulse(line, INK, 9, 0, 8)
+    s += bold("From data, to decisions, to language", 600, 52, 25, PALE, "middle") + wire(line, SOFT, 2.4, head=False) + pulse(line, INK, 9, 0, 8)
     for i, (k, verb) in enumerate(stops):
         d, x = CARDS[k], 96 + i * 168
-        s += f'<circle cx="{x}" cy="122" r="19" fill="#140a0a" stroke="{d["c"]}" stroke-width="3"/><circle class="b" style="animation-delay:{i * 1.3}s" cx="{x}" cy="122" r="9" fill="{d["c"]}"/>'
+        s += f'<circle cx="{x}" cy="122" r="19" fill="#0a0908" stroke="{d["c"]}" stroke-width="3"/><circle class="b" style="animation-delay:{i * 1.3}s" cx="{x}" cy="122" r="9" fill="{d["c"]}"/>'
         s += bold(d["name"], x, 176, 18.5, INK, "middle") + body(verb, x, 204, 19, d["c"], "middle")
-    save("journey", W, H, f'<g clip-path="url(#k)">{s}</g>', "From data to decisions to language: Bellabeat, DARB, APEX, SHIFAA, EnterpriseFlow AI, TalentFlow AI, LINGUAFORGE X.", EMBER, extra)
+    save("journey", W, H, f'<g clip-path="url(#k)">{s}</g>', "From data to decisions to language: Bellabeat, DARB, APEX, SHIFAA, EnterpriseFlow AI, TalentFlow AI, LINGUAFORGE X.", GOLD, extra)
     W, H = 640, 100 + len(stops) * 78
-    extra, s = ground(W, H, EMBER, "#140a0a")
+    extra, s = ground(W, H, GOLD, "#0a0908")
     line = f"M66 110V{110 + 78 * (len(stops) - 1)}"
-    s += bold("From data, to decisions, to language", 36, 56, 28, FLAME) + wire(line, SOFT, 2.4, head=False) + pulse(line, INK, 9, 0, 8)
+    s += bold("From data, to decisions, to language", 36, 56, 28, PALE) + wire(line, SOFT, 2.4, head=False) + pulse(line, INK, 9, 0, 8)
     for i, (k, verb) in enumerate(stops):
         d, y = CARDS[k], 110 + i * 78
-        s += f'<circle cx="66" cy="{y}" r="19" fill="#140a0a" stroke="{d["c"]}" stroke-width="3"/><circle cx="66" cy="{y}" r="9" fill="{d["c"]}"/>' + bold(d["name"], 110, y + 10, 28, INK) + body(verb, 604, y + 9, 26, d["c"], "end")
-    save("journey-m", W, H, f'<g clip-path="url(#k)">{s}</g>', "From data to decisions to language, in seven projects.", EMBER, extra)
+        s += f'<circle cx="66" cy="{y}" r="19" fill="#0a0908" stroke="{d["c"]}" stroke-width="3"/><circle cx="66" cy="{y}" r="9" fill="{d["c"]}"/>' + bold(d["name"], 110, y + 10, 28, INK) + body(verb, 604, y + 9, 26, d["c"], "end")
+    save("journey-m", W, H, f'<g clip-path="url(#k)">{s}</g>', "From data to decisions to language, in seven projects.", GOLD, extra)
 
 
 def matrix():
@@ -498,7 +500,7 @@ def matrix():
     rows = [("Python", "11111111"), ("FastAPI", "11111100"), ("PostgreSQL", "11111100"), ("Next.js, TypeScript", "11111100"), ("RAG and retrieval", "11110110"), ("LangGraph", "01010000"),
             ("pgvector", "01010000"), ("n8n", "00001100"), ("Docker", "11011100"), ("PyTorch, Transformers", "10000000"), ("Pandas, NumPy", "00000001")]
     W, H = 1200, 120 + len(rows) * 46
-    extra, s = ground(W, H, EMBER, "#140a0a")
+    extra, s = ground(W, H, GOLD, "#0a0908")
     X = lambda i: 350 + i * 110
     for i, k in enumerate(cols):
         name = {"assistant": "Assistant", "enterpriseflow": "Enterprise", "talentflow": "TalentFlow", "linguaforge": "LINGUAFORGE"}.get(k, CARDS[k]["name"])
@@ -512,7 +514,7 @@ def matrix():
             else:
                 s += f'<circle cx="{X(i)}" cy="{y}" r="3.5" fill="{SOFT}" opacity=".25"/>'
     label = "Tools by project. " + ". ".join(f"{n}: {', '.join(CARDS[cols[i]]['name'] for i, u in enumerate(used) if u == '1')}" for n, used in rows)
-    save("matrix", W, H, f'<g clip-path="url(#k)">{s}</g>', label, EMBER, extra)
+    save("matrix", W, H, f'<g clip-path="url(#k)">{s}</g>', label, GOLD, extra)
     W, y, s = 640, 58, ""
     for name, used in rows:
         s += bold(name, 36, y, 28, INK)
@@ -527,16 +529,16 @@ def matrix():
                 x += w
         y += 54
     H = y - 14
-    extra, back = ground(W, H, EMBER, "#140a0a")
-    save("matrix-m", W, H, f'<g clip-path="url(#k)">{back}{s}</g>', label, EMBER, extra)
+    extra, back = ground(W, H, GOLD, "#0a0908")
+    save("matrix-m", W, H, f'<g clip-path="url(#k)">{back}{s}</g>', label, GOLD, extra)
 
 
 def footer():
     W, H = 1200, 150
-    extra, s = ground(W, H, EMBER, "#160805")
+    extra, s = ground(W, H, GOLD, "#0a0908")
     line = "M180 46H1020"
-    s += wire(line, EMBER, 2, head=False) + pulse(line, FLAME, 4, 0, 6) + black("Systems people can check, and rely on.", 600, 96, 31, INK, "middle") + body("Rami Abu Lebdeh, Amman, Jordan", 600, 126, 19, DIM, "middle")
-    save("footer", W, H, f'<g clip-path="url(#k)">{s}</g>', "Systems people can check, and rely on. Rami Abu Lebdeh, Amman, Jordan", EMBER, extra)
+    s += wire(line, GOLD, 2, head=False) + pulse(line, PALE, 4, 0, 6) + black("Systems people can check, and rely on.", 600, 96, 31, INK, "middle") + body("Rami Abu Lebdeh, Amman, Jordan", 600, 126, 19, DIM, "middle")
+    save("footer", W, H, f'<g clip-path="url(#k)">{s}</g>', "Systems people can check, and rely on. Rami Abu Lebdeh, Amman, Jordan", GOLD, extra)
 
 
 if __name__ == "__main__":
