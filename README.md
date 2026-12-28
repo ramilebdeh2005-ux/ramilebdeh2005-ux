@@ -1,375 +1,385 @@
-<div align="center">
+<picture><source media="(max-width: 700px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" width="100%" alt="Rami Abu Lebdeh. Data Science and Artificial Intelligence, Amman, Jordan. I build agentic AI and multi-agent systems, Arabic language models, retrieval with verified answers, and data intelligence."></picture>
 
-<img src="assets/hero.svg" width="100%" alt="Rami Khaldon Abu Lebdeh — Data Science & Artificial Intelligence · AI Engineering · Agentic AI · Multi-Agent Systems · Data Intelligence">
+<p align="center">
+<a href="#projects"><img src="assets/b-projects.svg" width="155" alt="Projects"></a>
+<a href="#tools"><img src="assets/b-tools.svg" width="155" alt="Tools"></a>
+<a href="#background"><img src="assets/b-background.svg" width="155" alt="Experience"></a>
+<a href="#contact"><img src="assets/b-contact.svg" width="155" alt="Contact"></a>
+</p>
 
-<h3>Building intelligent systems that combine AI agents, LLMs, machine learning, and data to solve real-world problems.</h3>
+I design and build complete AI systems: the agents and models, the retrieval, and the backend, database, automation and interface around them. They share one rule: **an answer comes with its evidence, and important decisions stay with people.**
 
-<code>Python</code>&nbsp; <code>SQL</code>&nbsp; <code>LangGraph</code>&nbsp; <code>FastAPI</code>&nbsp; <code>RAG</code>&nbsp; <code>PostgreSQL</code>&nbsp; <code>Machine Learning</code>
+<a id="projects"></a>
 
-<sub>
-<a href="#featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
-<a href="#experience"><b>Experience</b></a> &nbsp;·&nbsp;
-<a href="#tech-stack"><b>Stack</b></a> &nbsp;·&nbsp;
-<a href="#contact"><b>Contact</b></a> &nbsp;·&nbsp;
-Amman, Jordan
-</sub>
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-map-m.svg"><img src="assets/s-map.svg" width="100%" alt="Project map. Eight systems. Pick one to jump to it."></picture></h2>
 
-</div>
-
-<br>
-
-## What I build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/build-agentic.svg" width="100%" alt="01 · Agentic AI">
-
-Agents with defined responsibilities, coordinated by an explicit orchestration layer instead of left to improvise.
-
-<sub>AI agents · agentic workflows · multi-agent orchestration · LLM applications · tool-based workflows · RAG</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/build-data.svg" width="100%" alt="02 · Data Intelligence">
-
-Systems that go past *what* changed in the data and investigate *why* — with the evidence attached.
-
-<sub>Business intelligence · analytical investigation · evidence-grounded answers · data validation · machine learning</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/build-decision.svg" width="100%" alt="03 · Decision Intelligence">
-
-Decisions examined from several specialized angles, checked, and escalated to people when the stakes require it.
-
-<sub>Multi-perspective reasoning · enterprise decision support · organizational memory · governance · verification</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/build-products.svg" width="100%" alt="04 · AI Products">
-
-End-to-end applications that put AI inside a real workflow — with the backend, data model, and controls around it.
-
-<sub>Conversational AI · AI assistants · backend AI systems · end-to-end applications · real business workflows</sub>
-
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="#linguaforge"><picture><source media="(max-width: 700px)" srcset="assets/go-linguaforge-m.svg"><img src="assets/go-linguaforge.svg" width="49%" alt="LINGUAFORGE X: Arabic NLP, MLOps, document AI"></picture></a>
+<a href="#apex"><picture><source media="(max-width: 700px)" srcset="assets/go-apex-m.svg"><img src="assets/go-apex.svg" width="49%" alt="APEX: multi-agent decision intelligence"></picture></a>
+<a href="#darb"><picture><source media="(max-width: 700px)" srcset="assets/go-darb-m.svg"><img src="assets/go-darb.svg" width="49%" alt="DARB: AI data investigation"></picture></a>
+<a href="#shifaa"><picture><source media="(max-width: 700px)" srcset="assets/go-shifaa-m.svg"><img src="assets/go-shifaa.svg" width="49%" alt="SHIFAA: WhatsApp agent for clinics"></picture></a>
+<a href="#enterpriseflow"><picture><source media="(max-width: 700px)" srcset="assets/go-enterpriseflow-m.svg"><img src="assets/go-enterpriseflow.svg" width="49%" alt="EnterpriseFlow AI: sales, stock and finance platform"></picture></a>
+<a href="#talentflow"><picture><source media="(max-width: 700px)" srcset="assets/go-talentflow-m.svg"><img src="assets/go-talentflow.svg" width="49%" alt="TalentFlow AI: hiring and HR automation"></picture></a>
+<a href="#assistant"><picture><source media="(max-width: 700px)" srcset="assets/go-assistant-m.svg"><img src="assets/go-assistant.svg" width="49%" alt="Knowledge Assistant: RAG with cited sources"></picture></a>
+<a href="#bellabeat"><picture><source media="(max-width: 700px)" srcset="assets/go-bellabeat-m.svg"><img src="assets/go-bellabeat.svg" width="49%" alt="Bellabeat: data analysis and BI"></picture></a>
+</p>
 
 <br>
 
-## Featured projects
+<a id="flagship"></a>
 
-<img src="assets/apex.svg" width="100%" alt="APEX — Autonomous Process & Enterprise X-Framework. Flagship multi-agent decision intelligence platform, completed. Decision request → CEO executive orchestrator → specialized executive agents (CFO, CMO, CRO, CLO, CHRO, CTO), organizational memory (CDO) and governance (BRD) → evidence / claims → QA verification → decision intelligence → human decision maker.">
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-flagship-m.svg"><img src="assets/s-flagship.svg" width="100%" alt="Flagship AI systems. The deepest engineering: agents, language models, retrieval and verification."></picture></h2>
 
-**APEX is a completed enterprise-grade multi-agent decision intelligence platform I designed and built to orchestrate specialized AI executives, retrieve organizational knowledge, validate evidence, apply governance controls, and produce structured, auditable decisions.**
+<a id="linguaforge"></a>
 
-<sub>Agentic AI · Multi-Agent Systems · LLM Engineering · RAG · Decision Intelligence · AI Governance · Backend Architecture</sub>
+<picture><source media="(max-width: 700px)" srcset="assets/linguaforge-m.svg"><img src="assets/linguaforge.svg" width="100%" alt="LINGUAFORGE X: Arabic AI, from dataset to cited answer. 331 automated tests, 50 model versions, 5 Arabic NLP tools."></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**The problem.** Arabic NLP work is usually scattered: a notebook for training, a script for evaluation, and a demo that cannot say which model or data produced its answer.
 
-**The problem**<br>
-Cross-functional decisions crawl through departments one at a time, while a general-purpose assistant offers a single unchecked narrative — with no way to notice that its financial assumption contradicts its legal one.
-
-</td>
-<td width="50%" valign="top">
-
-**What I built**<br>
-I architected the system and implemented it end to end: a LangGraph state graph that runs ten specialized executive agents, retrieves precedent from organizational memory, verifies every claim, and escalates to a human whenever a governance threshold is crossed.
-
-</td>
-</tr>
-</table>
+**What I built.** One local platform for the whole path. Datasets are versioned, training runs through a queue, every model is registered with checksums, and documents are answered by quoting them, page included.
 
 <details>
-<summary><b>The ten specialized units</b> — distinct responsibilities, not ten copies of one chatbot</summary>
+<summary><b>What is inside</b></summary>
+<br>
+
+| Area | What it does |
+|---|---|
+| **Arabic NLP** | Sentiment, named entities, dialects, semantic search and a tokenizer explorer |
+| **Models from scratch** | An Arabic Transformer encoder and a 3.3-million-parameter language model, trained on Arabic Wikipedia |
+| **Document intelligence** | Reads PDF, DOCX, TXT and Markdown; retrieves by characters, by meaning, or both; quotes the source sentence and opens its page |
+| **MLOps** | Checksummed model registry, promotion gates, dataset versions, monitoring, and backup with a tested restore |
+| **Benchmarks** | Models compared with 95% confidence intervals, on test data the training code cannot read |
+| **Interface** | Arabic (RTL) and English, light and dark, accessibility-checked on desktop and mobile |
+
+</details>
+
+<details>
+<summary><b>How an answer is made</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+  A[Arabic or English file] --> B[Rebuild text and lines]
+  B --> C[(Passages with exact positions)]
+  Q[Question] --> D[Search by characters and meaning]
+  C --> D --> E{Enough evidence?}
+  E -- yes --> F[Copy the best sentence]
+  F --> G{Same as the stored page?}
+  G -- yes --> H[Answer, quote and page]
+  E -- no --> I[Not found in your files]
+```
+
+**Two problems worth the effort.** PDF libraries return Arabic in the wrong order, so the extractor rebuilds every line from character positions. And generated text can invent facts, so an answer here is a copied sentence, compared with the stored page before it is shown.
+
+</details>
+
+<details>
+<summary><b>See it running</b></summary>
+<br>
+
+<img src="assets/linguaforge-ask.webp" width="100%" alt="An Arabic question answered with a sentence quoted from page 3 of a PDF.">
+
+<sub>A question in Arabic, answered with a quote and its page.</sub>
+
+<img src="assets/linguaforge-viewer.webp" width="100%" alt="The document viewer with the quoted sentence highlighted.">
+
+<sub>Every citation opens the document at the exact sentence.</sub>
+
+<img src="assets/linguaforge-names.webp" width="49%" alt="A person, a place and an organization marked in Arabic text."> <img src="assets/linguaforge-benchmarks.webp" width="49%" alt="Model benchmarks with confidence intervals.">
+
+<sub>Named entities in Arabic text, and model benchmarks with confidence intervals.</sub>
+
+</details>
+
+<br>
+
+<a id="apex"></a>
+
+<picture><source media="(max-width: 700px)" srcset="assets/apex-m.svg"><img src="assets/apex.svg" width="100%" alt="APEX, Autonomous Process and Enterprise X-Framework: ten specialized AI units study one decision, verify the claims, and hand a person a traceable result. 4,327 backend tests, 20 of 20 requirements met."></picture>
+
+**The problem.** Cross-functional decisions crawl through departments one at a time, while a general assistant offers a single unchecked story and cannot notice that its financial assumption contradicts its legal one.
+
+**What we built.** A LangGraph state graph runs ten specialized units, retrieves precedent from organizational memory, verifies the claims, and escalates to a person whenever a governance threshold is crossed. Completed graduation project, built in a team of four.
+
+<details>
+<summary><b>The ten units</b></summary>
 <br>
 
 | Unit | Responsibility |
 |---|---|
-| **CEO** | Executive orchestrator — decomposes the decision and coordinates the council |
+| **CEO** | Breaks the decision down and coordinates the council |
 | **CFO** | Financial implications |
-| **CMO** | Market and marketing considerations |
-| **CRO** | Revenue implications |
-| **CLO** | Legal and compliance — a veto gate before a decision can pass |
-| **CHRO** | Workforce and organizational implications |
+| **CMO** | Market and marketing |
+| **CRO** | Revenue |
+| **CLO** | Legal and compliance, with a veto |
+| **CHRO** | Workforce and organization |
 | **CTO** | Technical feasibility |
-| **CDO** | Organizational memory — retrieves relevant precedents *before* analysis begins |
-| **QA** | Quality assurance — checks claims and output consistency |
-| **BRD** | Board governance — escalation rules decide when a human must decide or approve |
+| **CDO** | Organizational memory: finds precedents before the analysis begins |
+| **QA** | Checks claims and consistency |
+| **BRD** | Board governance: rules decide when a person must approve |
 
 </details>
 
 <details>
-<summary><b>What I engineered</b></summary>
+<summary><b>Architecture and engineering</b></summary>
 <br>
+
+```mermaid
+flowchart TD
+  A[Decision request] --> B[CDO: recall precedent]
+  B --> C[CEO: split the question]
+  C --> D[CFO, CMO, CRO, CLO, CHRO, CTO in parallel]
+  D --> E{Positions conflict?}
+  E -- yes --> F[Negotiation] --> G[QA: verify claims]
+  E -- no --> G
+  G --> H{Legal veto or board threshold?}
+  H -- no --> I[Decision dossier]
+  H -- yes --> J[Human approval] --> I
+  I --> K[(Replayable trace)]
+```
 
 | Layer | Implementation |
 |---|---|
-| **Orchestration** | Deterministic LangGraph state graph with parallel executive analysis and negotiation when positions conflict |
-| **Agents** | The executive agent ecosystem — each unit role-constrained to one perspective on the decision |
-| **Memory & RAG** | Organizational memory and precedent retrieval on PostgreSQL + pgvector |
-| **Verification** | QA layer that checks claims, evidence, and consistency before a decision is assembled |
-| **Decision intelligence** | Structured decision dossiers built from the council's verified output |
-| **Governance** | Board escalation rules, human approval, and role-based authority over consequential decisions |
-| **Auditability** | Decision traces — every step recorded, replayable, and auditable |
-| **Platform** | FastAPI backend, Next.js frontend integration, persistence, and a provider-agnostic model-routing abstraction |
-
-Taken through final hardening and verification as a completed system.
+| **Orchestration** | Deterministic state graph with parallel analysis and negotiation |
+| **Memory** | Precedent retrieval on PostgreSQL and pgvector |
+| **Verification** | Claims, evidence and consistency are checked before a decision is assembled |
+| **Governance** | Escalation rules, human approval, role-based authority |
+| **Auditability** | Every step is recorded and can be replayed |
+| **Platform** | FastAPI, Next.js, and one interface over several model providers |
 
 </details>
 
-<p align="right"><sub><b>STATUS: COMPLETED</b> &nbsp;·&nbsp; PRIVATE — ARCHITECTURE CASE STUDY</sub></p>
+<br>
+
+<a id="darb"></a>
+
+<picture><source media="(max-width: 700px)" srcset="assets/darb-m.svg"><img src="assets/darb.svg" width="100%" alt="DARB: autonomous business intelligence. It plans, queries the data read-only, tests the causes and attaches the evidence."></picture>
+
+**The problem.** Dashboards show *what* changed. Finding out *why* still takes an analyst, a query editor and hours of back-and-forth, and the answer rarely shows its evidence.
+
+**What I built.** An investigation workflow that plans, queries the data read-only, tests candidate causes, and answers with the query and result behind every figure. It extends the open-source DB-GPT engine.
+
+<details>
+<summary><b>Architecture and engineering</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+  A[Question or metric alert] --> B[Plan]
+  B --> C[Parallel sub-agents]
+  C --> D[Read-only SQL]
+  C --> E[Python statistics]
+  C --> F[Document retrieval]
+  D --> G[Test each cause]
+  E --> G
+  F --> G
+  G --> H{Figure found in a result?}
+  H -- yes --> I[Answer with its queries]
+  H -- no --> J[Flagged as unverified]
+```
+
+| Layer | What it does |
+|---|---|
+| **Investigation** | Compares periods, drills into contributors, checks supply-side causes, reconciles totals |
+| **Monitoring** | Scheduled detectors (threshold, change, z-score) can open an investigation on their own |
+| **Trust** | A verifier flags any figure that no query result supports |
+| **Access** | Organization-scoped, read-only, with an audit trail |
+| **Interface** | Arabic and English, Arabic-first |
+
+</details>
 
 <br>
 
-<img src="assets/darb.svg" width="100%" alt="DARB — Autonomous Business Intelligence Platform. Flagship AI / data intelligence project, private case study. Workflow: business question → context / data → planning → SQL + analysis → hypotheses → validation → verification → business answer.">
+<a id="shifaa"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture><source media="(max-width: 700px)" srcset="assets/shifaa-m.svg"><img src="assets/shifaa.svg" width="100%" alt="SHIFAA: AI assistant for clinics on WhatsApp. Patients book in Arabic or English and every slot is checked against the real calendar. 942 automated tests."></picture>
 
-**The problem**<br>
-Dashboards show *what* changed. Finding out *why* still takes an analyst, a query editor, and hours of back-and-forth — and the answer rarely shows its evidence.
+**The problem.** Clinic teams lose their day to routine WhatsApp messages, calendar changes and reminders, while freed appointments sit empty.
 
-</td>
-<td width="50%" valign="top">
-
-**What I built**<br>
-Designed and built DARB: an investigation workflow that plans, queries the data read-only, tests candidate causes, and answers with the queries and results behind every figure.
-
-</td>
-</tr>
-</table>
+**What I built.** A WhatsApp agent that books against real availability, answers from the clinic's own documents, sends reminders, offers freed slots to a waitlist, and passes clinical questions to staff. A staff dashboard and copilot come with it.
 
 <details>
-<summary><b>Capabilities &amp; architecture</b></summary>
+<summary><b>Architecture and engineering</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+  A[WhatsApp message] --> B[Signed webhook]
+  B --> C[LangGraph agent picks a tool]
+  C --> D[Booking]
+  C --> E[Clinic documents]
+  C --> F[Staff handoff]
+  D --> G{Slot free in the live calendar?}
+  G -- yes --> H[Preview and confirm] --> I[(Appointment)]
+  G -- no --> J[Offer another slot]
+  I --> K[Reminders and waitlist]
+```
+
+| Layer | What it does |
+|---|---|
+| **Booking** | The model asks, code decides: double bookings cannot be created through chat |
+| **Knowledge** | Prices, hours and policies come from the clinic's own files, through retrieval on pgvector |
+| **Automation** | Reminders, no-show follow-up, and a waitlist with one live offer per patient |
+| **Staff copilot** | Works with exactly the permissions of each role; important actions wait for a person |
+| **Security** | Patient messages are treated as data, never as instructions; every action is recorded |
+| **Platform** | Multi-clinic isolation, durable outbox and worker, Claude and the WhatsApp Cloud API |
+
+</details>
+
+<br>
+
+<a id="platforms"></a>
+
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-platforms-m.svg"><img src="assets/s-platforms.svg" width="100%" alt="Business platforms. Complete products where AI works inside real operations."></picture></h2>
+
+<a id="enterpriseflow"></a>
+
+<picture><source media="(max-width: 700px)" srcset="assets/enterpriseflow-m.svg"><img src="assets/enterpriseflow.svg" width="100%" alt="EnterpriseFlow AI: sales, stock, purchasing and finance in one Arabic-first workspace, with four governed agents and five n8n workflows behind one audited API."></picture>
+
+**The problem.** Small teams run sales, stock, purchasing and finance in separate tools. Approvals get lost, numbers disagree, and automation often means a script with direct database access.
+
+**What I built.** A multi-tenant operations platform: CRM and sales, inventory and purchasing, a double-entry ledger, approvals, people and tasks. Four AI agents read or propose, and five n8n workflows use the same permissioned API as people.
+
+<details>
+<summary><b>Architecture and engineering</b></summary>
 <br>
 
 | Layer | What it does |
 |---|---|
-| **Investigation** | Business-question investigation · planning · multi-agent orchestration · hypothesis management |
-| **Analysis** | SQL generation · data-quality analysis · statistical analysis · visualization · reporting |
-| **Trust** | Evidence grounding · validation · verification — any figure no query result supports is flagged as unverified |
-| **Operations** | Scheduled metric monitoring that can start an investigation on its own · organization-scoped access · audit trail |
-| **Interface** | Arabic and English, Arabic-first RTL |
-
-**Stack** &nbsp; Python · FastAPI · SQL · DuckDB · PostgreSQL · RAG · Claude / OpenAI · Next.js · TypeScript
+| **Business modules** | Leads, quotes, approvals and orders; stock and suppliers; invoices, payments, expenses, P&L and trial balance |
+| **Governed AI** | Sales, supply chain, finance and executive agents, with tools in risk tiers and a safety evaluation gate |
+| **Automation** | Lead intake, SLA monitor, daily briefing, inventory threshold and error intake, all idempotent |
+| **Trust** | Tenant isolation, role permissions, audit log, and a ledger the database itself keeps balanced |
+| **Interface** | Arabic-first and English, light and dark, command palette, approvals inbox, copilot |
 
 </details>
 
-<p align="right"><sub><b>PRIVATE PROJECT</b> &nbsp;·&nbsp; Python · FastAPI · SQL · DuckDB · PostgreSQL · Next.js · TypeScript</sub></p>
+<details>
+<summary><b>See it running</b></summary>
+<br>
+
+<img src="assets/enterpriseflow-app.png" width="100%" alt="EnterpriseFlow AI sales screen with quotes in draft, pending and accepted states.">
+
+<sub>Sales and CRM, with synthetic demo data.</sub>
+
+<img src="assets/enterpriseflow-n8n.png" width="100%" alt="An n8n canvas that lays out the five production workflows.">
+
+<sub>A showcase canvas in n8n that lays out the five workflows side by side.</sub>
+
+</details>
 
 <br>
 
-<img src="assets/enterpriseflow.svg" width="100%" alt="EnterpriseFlow AI — Connected Business Operations. Governed business-operations platform, private case study. A team works in one Arabic-first web app; a permissioned FastAPI business layer enforces rules, transactions and audit on PostgreSQL data, four governed AI agents that read or propose while people approve, and five n8n workflows that call the same API.">
+<a id="talentflow"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture><source media="(max-width: 700px)" srcset="assets/talentflow-m.svg"><img src="assets/talentflow.svg" width="100%" alt="TalentFlow AI: hiring and the whole employee lifecycle on one platform, with quoted evidence for every candidate. 20 n8n workflows and 22 pages."></picture>
 
-**The problem**<br>
-Small teams run sales, stock, purchasing and finance in separate tools — approvals get lost, numbers disagree, and "automation" often means a script with direct access to the database.
+**The problem.** HR teams juggle hiring, onboarding, leave and policy questions across disconnected tools, and an AI that ranks people by a number cannot explain itself.
 
-</td>
-<td width="50%" valign="top">
-
-**What I built**<br>
-Designed and built end to end: a multi-tenant operations platform — CRM and sales, inventory and procurement, a double-entry ledger, approvals, people and tasks — with four governed AI agents that can only read or propose, and five n8n workflows that go through the same permissioned API as people do.
-
-</td>
-</tr>
-</table>
+**What I built.** Recruitment from requisition to accepted offer, the full employee lifecycle, a policy assistant that answers with citations, and 20 n8n workflows that react to platform events. An authorized person makes every consequential decision.
 
 <details>
-<summary><b>Capabilities &amp; architecture</b></summary>
+<summary><b>Architecture and engineering</b></summary>
 <br>
 
 | Layer | What it does |
 |---|---|
-| **Business modules** | Leads → quotes → approvals → orders · stock ledger, suppliers, purchase requests and orders · invoices, payments, expenses, P&amp;L and trial balance |
-| **Governed AI** | Four agents (Sales, Supply Chain, Finance, Executive) with narrow tools in risk tiers — read-only, reversible draft, proposal-only — behind a safety-evaluation gate; the provider is a clearly labelled mock |
-| **Automation** | Five n8n workflows — lead intake, SLA monitor, daily briefing, inventory threshold, error intake — idempotent, correlated, and calling the API, never the database |
-| **Trust** | Tenant isolation · role permissions · human approval on consequential actions · audit log · database-enforced balanced ledger |
-| **Interface** | Arabic-first (RTL) and English · light and dark · command palette · approvals inbox · Copilot |
-| **Quality** | Automated backend and browser acceptance test suites, run locally |
-
-**Stack** &nbsp; Next.js · TypeScript · FastAPI · Python · PostgreSQL · n8n · Docker
+| **Recruitment** | Approved requisitions, CV intake, an evidence matrix with quoted spans, interviews with blind feedback, approved offers |
+| **Employee lifecycle** | Onboarding, leave ledger, attendance, training, performance, payroll drafts and offboarding |
+| **Knowledge** | Policy answers with citations in English and Arabic, with access levels and versions |
+| **AI layer** | Schema-checked outputs, bounded retries and prompt-injection tests behind a provider adapter |
+| **Automation** | A transactional outbox feeds the workflows, so events survive downtime and can be reprocessed |
+| **Platform** | Tenant isolation, role permissions, append-only audit log, Arabic-first interface |
 
 </details>
 
-<details>
-<summary><b>See it running</b> — real screenshots, synthetic demo data</summary>
 <br>
 
-<img src="assets/enterpriseflow-app.png" width="100%" alt="EnterpriseFlow AI, Sales and CRM screen: quotes with draft, pending-approval and accepted states, and the module navigation.">
+<a id="foundations"></a>
 
-<sub>The application: leads → quotes → approvals → orders, with the whole workspace one click away.</sub>
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-foundations-m.svg"><img src="assets/s-foundations.svg" width="100%" alt="Foundations. Public repositories: retrieval and data analysis."></picture></h2>
 
-<br><br>
+<a id="assistant"></a>
 
-<img src="assets/enterpriseflow-n8n.png" width="100%" alt="The n8n editor showing a saved, inactive showcase workflow: five triggers, a shared control layer, five business lanes and reference nodes for the FastAPI business layer.">
+<picture><source media="(max-width: 700px)" srcset="assets/assistant-m.svg"><img src="assets/assistant.svg" width="100%" alt="Knowledge Assistant: ask your own files a question and get an answer with its sources. Built during my AI internship."></picture>
 
-<sub>The real n8n editor with a saved, inactive showcase workflow that lays the responsibilities of the five production workflows out on one canvas.</sub>
+**The problem.** A general chatbot answers from memory, so a team cannot tell which answers come from its own documents.
 
-</details>
+**What I built.** A command-line assistant that retrieves the closest passages, answers only from them, and lists the source of every answer. Files are hashed, so only new or changed documents are processed again.
 
-<p align="right"><sub><b>PRIVATE PROJECT</b> &nbsp;·&nbsp; LOCAL PORTFOLIO MVP &nbsp;·&nbsp; Next.js · TypeScript · FastAPI · PostgreSQL · n8n</sub></p>
+**[Open the repository](https://github.com/ramilebdeh2005-ux/AI-Agent)**
+
 
 <br>
 
-<img src="assets/shifaa.svg" width="100%" alt="SHIFAA — AI Assistant for Clinics. Applied AI / conversational agent, private case study. A patient messages on WhatsApp; the AI agent routes the request to booking via a deterministic scheduler, grounded answers from clinic documents (RAG), or handoff to staff. Consequential actions are previewed, confirmed by a person, and re-verified against live data.">
+<a id="bellabeat"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture><source media="(max-width: 700px)" srcset="assets/bellabeat-m.svg"><img src="assets/bellabeat.svg" width="100%" alt="Bellabeat fitness data analysis: from raw Fitbit records to marketing recommendations. The chart shows calories burned by daily steps."></picture>
 
-**The problem**<br>
-Clinic teams lose their day to routine WhatsApp messages, calendar changes, and reminders — while freed-up appointment slots sit empty.
+**The problem.** Bellabeat, a wellness brand, wants to know how people really use fitness trackers, and what its marketing should do about it.
 
-</td>
-<td width="50%" valign="top">
+**What I built.** Cleaned and joined activity and sleep records, engineered an *awake-in-bed* measure, studied behaviour user by user, and turned the patterns into recommendations and a dashboard.
 
-**What I built**<br>
-Designed and built end to end: a WhatsApp agent that books against real availability, answers from the clinic's own documents, sends reminders, offers freed slots to a waitlist, and hands anything clinical or uncertain to staff — plus the staff dashboard and copilot.
+**[Open the repository](https://github.com/ramilebdeh2005-ux/Bellabelt)**
 
-</td>
-</tr>
-</table>
 
-<details>
-<summary><b>Capabilities &amp; architecture</b></summary>
 <br>
 
-| Layer | What it does |
+<picture><source media="(max-width: 700px)" srcset="assets/journey-m.svg"><img src="assets/journey.svg" width="100%" alt="From data, to decisions, to language: Bellabeat, DARB, APEX, SHIFAA, EnterpriseFlow AI, TalentFlow AI, LINGUAFORGE X."></picture>
+
+<br>
+
+<a id="approach"></a>
+
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-approach-m.svg"><img src="assets/s-approach.svg" width="100%" alt="How I engineer. Eight principles, each one visible in a project."></picture></h2>
+
+| Principle | Where you can see it |
 |---|---|
-| **Conversation** | Patients message the clinic's own WhatsApp number in Arabic or English; the agent understands the request and chooses which tool to call |
-| **Booking** | Every slot is checked against the doctor's real calendar and business hours before it is offered — double bookings cannot be created through chat |
-| **Knowledge** | Hours, prices and policies are answered from the clinic's own uploaded documents (RAG on pgvector); when it does not know, it says so instead of guessing |
-| **Automation** | Reminders, follow-ups after no-shows, and a waitlist that offers freed slots in order — one live offer per patient, never double-promised |
-| **Staff copilot** | Staff run the day by chat with exactly the permissions of their role; consequential actions are previewed, wait for a person, and are re-verified against live data |
-| **Trust** | No medical advice; anything medical or uncertain goes to staff; patient messages are treated as data, never as instructions; every action is recorded |
-| **Platform** | Multi-clinic isolation · signed WhatsApp webhooks · durable outbox and worker · Arabic-first RTL dashboard · integrated with the real Claude model and the WhatsApp Cloud API |
-
-**Stack** &nbsp; Python · FastAPI · LangGraph · Claude · PostgreSQL · pgvector · WhatsApp Cloud API · Next.js · TypeScript
-
-</details>
-
-<p align="right"><sub><b>PRIVATE PROJECT</b> &nbsp;·&nbsp; Python · FastAPI · LangGraph · Claude · PostgreSQL · pgvector · WhatsApp Cloud API · Next.js · TypeScript</sub></p>
+| **Ground answers in evidence** | LINGUAFORGE X quotes the page. DARB attaches the query behind every figure. |
+| **Let the model ask and code decide** | In SHIFAA the model picks a tool, and deterministic code decides what is allowed. |
+| **Give every agent one job** | Each APEX unit owns one perspective on the decision. |
+| **Orchestrate, do not improvise** | Explicit state graphs define who runs, when, and with which inputs. |
+| **Design governance in** | Approval and escalation thresholds are part of the system from the start. |
+| **Automate through the front door** | EnterpriseFlow AI workflows use the same audited API as people, never the database. |
+| **Build systems, not demos** | Sign-in, audit trails, tests and failure handling belong to the first design. |
+| **Start from a real workflow** | First the work someone actually does, then where AI belongs in it. |
 
 <br>
 
-<img src="assets/talentflow.svg" width="100%" alt="TalentFlow AI — AI-Assisted HR Platform. AI product / HR automation, private case study. Recruitment, employee lifecycle and an HR policy assistant feed an n8n event backbone; consequential decisions pass a human decision gate. Evidence, not scores: candidates get a quoted evidence matrix, never an automated rank.">
+<a id="tools"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-tools-m.svg"><img src="assets/s-tools.svg" width="100%" alt="Tools, and where I used them. Every dot is a project that runs on it."></picture></h2>
 
-**The problem**<br>
-HR teams juggle hiring, onboarding, leave, and policy questions across disconnected tools — and AI that ranks candidates or decides on its own is a liability, not a help.
-
-</td>
-<td width="50%" valign="top">
-
-**What I built**<br>
-Designed and built end to end: recruitment from requisition to accepted offer, the full employee lifecycle, a policy assistant that answers from approved policies with citations — or abstains — and n8n workflows that react to platform events. Every consequential decision stays with an authorized person.
-
-</td>
-</tr>
-</table>
+<picture><source media="(max-width: 700px)" srcset="assets/matrix-m.svg"><img src="assets/matrix.svg" width="100%" alt="Tools by project. Python: all eight. FastAPI, PostgreSQL, Next.js and TypeScript: LINGUAFORGE X, APEX, DARB, SHIFAA, EnterpriseFlow AI and TalentFlow AI. Retrieval: LINGUAFORGE X, APEX, DARB, SHIFAA, TalentFlow AI and Knowledge Assistant. LangGraph and pgvector: APEX and SHIFAA. n8n: EnterpriseFlow AI and TalentFlow AI. PyTorch and Transformers: LINGUAFORGE X. Pandas and NumPy: Bellabeat."></picture>
 
 <details>
-<summary><b>Capabilities &amp; architecture</b></summary>
+<summary><b>The full tool list</b></summary>
 <br>
-
-| Layer | What it does |
-|---|---|
-| **Recruitment** | Requisitions with separation-of-duties approval · CV intake · evidence matrix with quoted spans (no scores or ranks) · interviews with blind feedback · approved offers that convert to one employee |
-| **Employee lifecycle** | Onboarding with task dependencies · leave ledger · attendance corrections · training · performance · payroll drafts · offboarding with legal hold |
-| **Knowledge** | Approved-policy search with citations or abstention, in English and Arabic, with access levels and versioning |
-| **AI layer** | Drafting behind a provider adapter — schema-validated outputs, bounded retries, prompt-injection tests |
-| **Automation** | Event-driven n8n workflows fed by a transactional outbox, with safe reprocessing |
-| **Platform** | Multi-tenant isolation · RBAC · append-only audit log · Arabic-first RTL interface, light / dark |
-
-**Stack** &nbsp; Python · FastAPI · PostgreSQL · n8n · Next.js · TypeScript · Docker
-
-</details>
-
-<p align="right"><sub><b>PRIVATE PROJECT</b> &nbsp;·&nbsp; PORTFOLIO RELEASE &nbsp;·&nbsp; Python · FastAPI · PostgreSQL · n8n · Next.js · TypeScript</sub></p>
-
-<br>
-
-<a href="https://github.com/ramilebdeh2005-ux/Bellabelt"><img src="assets/bellabeat.svg" width="100%" alt="Bellabeat Fitness Data Analysis — data analytics / business intelligence, public repository. Raw data → cleaning → exploratory analysis → behavioral patterns → visualization → business insights."></a>
-
-Analysis of Fitbit activity and sleep data to support Bellabeat's marketing strategy: cleaning and merging the datasets, engineering an *awake-in-bed* feature, user-level behavioural analysis, and recommendations such as personalized activity reminders and behavioural segmentation.
-
-<p align="right"><a href="https://github.com/ramilebdeh2005-ux/Bellabelt"><b>View repository →</b></a></p>
-
-<br>
-
-## The thread
-
-<img src="assets/journey.svg" width="100%" alt="From data to intelligence to autonomy: Bellabeat (data analysis) → DARB (data intelligence + AI agents) → APEX (decision intelligence + multi-agent) → SHIFAA (applied AI product) → EnterpriseFlow AI (governed business operations) → TalentFlow AI (human-centred HR automation).">
-
-<p align="center"><sub>Different problems, one direction: turning data and AI agents into systems people can actually rely on.</sub></p>
-
-<br>
-
-## Experience
-
-**AI Intern — Shamsieh Technology Services** &nbsp;·&nbsp; <sub>Amman, Jordan &nbsp;·&nbsp; July 2026 – August 2026 &nbsp;·&nbsp; 240 hours</sub>
-
-- Built a grounded RAG knowledge-base assistant with source citations and explicit "not found" handling — [`AI-Agent`](https://github.com/ramilebdeh2005-ux/AI-Agent).
-
-<br>
-
-## Tech stack
 
 | Area | Technologies |
 |---|---|
-| **AI & Agentic AI** | AI Agents · Agentic Workflows · Multi-Agent Systems · LLM Applications · RAG · LangGraph |
-| **Programming** | Python · SQL · TypeScript |
-| **ML & Data Science** | Machine Learning · Deep Learning · NLP · Scikit-learn · Pandas · NumPy · EDA · Data Cleaning · Feature Engineering · Predictive Modeling · Model Evaluation |
-| **Backend & Data** | FastAPI · REST APIs · PostgreSQL · DuckDB |
-| **Analytics & BI** | Power BI · Tableau · Data Analysis · Data Visualization · Dashboard Development |
-| **Frontend** | Next.js · React · Tailwind CSS |
-| **Tools** | Git · GitHub · Jira · n8n · Docker · Jupyter Notebook · VS Code |
+| **AI and agents** | LangGraph, RAG, multi-agent systems, tool calling, Claude, OpenAI, Gemini |
+| **Machine learning** | PyTorch, Transformers, scikit-learn, ONNX Runtime, NLP, feature engineering, model evaluation |
+| **Data** | Python, SQL, Pandas, NumPy, DuckDB, Power BI, Tableau, Excel |
+| **Backend** | FastAPI, REST APIs, PostgreSQL, pgvector, Docker |
+| **Automation** | n8n, webhooks, transactional outbox |
+| **Frontend** | TypeScript, Next.js, React, Tailwind CSS |
+| **Workflow** | Git, GitHub, Jira, Jupyter, VS Code |
+
+</details>
 
 <br>
 
-## Engineering approach
+<a id="background"></a>
 
-| Principle | In practice |
-|---|---|
-| **Build systems, not demos** | Auth, audit trails, tests, and failure handling are part of the first design, not a later phase. |
-| **Ground AI outputs in evidence** | DARB attaches the query and result behind every figure, and flags any number nothing supports. |
-| **Probabilistic AI, deterministic checks** | In SHIFAA the model chooses what to ask for; deterministic code decides what is allowed to happen. |
-| **Agents around clear responsibilities** | APEX units are role-constrained — each owns one perspective on the decision. |
-| **Orchestration over improvisation** | Explicit state graphs define who runs, when, and with which inputs. |
-| **Governance is system design** | Human approval and escalation thresholds are built in, not bolted on. |
-| **Automation through the front door** | In EnterpriseFlow AI, n8n workflows call the same permissioned, audited API that people use — never the database. |
-| **Real problems first** | Start from a workflow someone actually runs, then decide where AI belongs in it. |
+<h2><picture><source media="(max-width: 700px)" srcset="assets/s-background-m.svg"><img src="assets/s-background.svg" width="100%" alt="Experience and education. Internship, degree and certifications."></picture></h2>
 
-<br>
+**AI Intern, Shamsieh Technology Services**<br>
+Amman, Jordan. July to August 2026, 240 hours.<br>
+Built a grounded RAG assistant with source citations and explicit "not found" handling: [AI-Agent](https://github.com/ramilebdeh2005-ux/AI-Agent).
 
-## Currently exploring
-
-Agentic AI · Multi-Agent Systems · LLM Applications · RAG · AI Data Intelligence · Decision Intelligence · Machine Learning · Production-oriented AI systems · AI system architecture
-
-<br>
-
-## Education & certifications
-
-**B.Sc. in Data Science and Artificial Intelligence** — Amman Arab University &nbsp;·&nbsp; <sub>Expected 2027</sub>
+**B.Sc. in Data Science and Artificial Intelligence, Amman Arab University**<br>
+Expected 2027.
 
 | Issuer | Certification |
 |---|---|
@@ -381,16 +391,12 @@ Agentic AI · Multi-Agent Systems · LLM Applications · RAG · AI Data Intellig
 
 <br>
 
-## Contact
+<a id="contact"></a>
 
-<p>
-<a href="https://www.linkedin.com/in/rami-abu-lebdeh-2888a240"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-rami--abu--lebdeh-22D3EE?style=for-the-badge&labelColor=0B1020"></a>
-<a href="mailto:rami.lebdeh2005@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-rami.lebdeh2005%40gmail.com-818CF8?style=for-the-badge&labelColor=0B1020"></a>
-<a href="https://github.com/ramilebdeh2005-ux"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ramilebdeh2005--ux-2DD4BF?style=for-the-badge&labelColor=0B1020"></a>
+<p align="center">
+<a href="https://www.linkedin.com/in/rami-abu-lebdeh-2888a240b"><img src="assets/b-linkedin.svg" height="48" alt="LinkedIn"></a>
+<a href="mailto:rami.lebdeh2005@gmail.com"><img src="assets/b-email.svg" height="48" alt="Email rami.lebdeh2005@gmail.com"></a>
+<a href="https://github.com/ramilebdeh2005-ux?tab=repositories"><img src="assets/b-github.svg" height="48" alt="GitHub repositories"></a>
 </p>
 
-<sub>Open to conversations about AI engineering, agentic systems, and data intelligence.</sub>
-
-<br>
-
-<img src="assets/footer.svg" width="100%" alt="From data to decisions — building intelligent systems. Amman, Jordan.">
+<picture><img src="assets/footer.svg" width="100%" alt="Systems people can check, and rely on. Rami Abu Lebdeh, Amman, Jordan"></picture>
